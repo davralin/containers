@@ -4,7 +4,7 @@ variable "APP" {
 
 variable "ANSIBLE_CORE_VERSION" {
   // renovate: datasource=pypi depName=ansible-core versioning=pep440
-  default = "2.22.0"
+  default = "2.22.1"
 }
 
 variable "TAGS" {
