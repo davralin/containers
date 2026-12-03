@@ -4,7 +4,7 @@ version: 3
 images:
   base_image:
     # renovate: datasource=docker depName=registry.access.redhat.com/ubi10/ubi versioning=loose
-    name: registry.access.redhat.com/ubi10/ubi:10.3-1796171997@sha256:bc438ecdd7990b290f981020d3b013ce9e6b632860284355ff6d4cf80f91677c
+    name: registry.access.redhat.com/ubi10/ubi:10.3-1796317848@sha256:63cb75cb0df7775e722843be050ed2cbd8dd8871d15dfd759b8c5014a42f62f0
 
 dependencies:
   ansible_core:
