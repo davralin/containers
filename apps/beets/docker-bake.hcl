@@ -13,7 +13,7 @@ variable "DIGEST" {
 
 variable "PYPI_VERSION" {
   // renovate: datasource=pypi depName=beets versioning=pep440
-  default = "2.14.1"
+  default = "2.15.0"
 }
 
 variable "IMAGE_VERSION" {
