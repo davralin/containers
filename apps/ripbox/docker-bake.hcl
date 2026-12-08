@@ -23,7 +23,7 @@ variable "SPOTDL_VERSION" {
 
 variable "YT_DLP_EJS_VERSION" {
   // renovate: datasource=pypi depName=yt-dlp-ejs versioning=pep440
-  default = "0.8.0"
+  default = "0.9.0"
 }
 
 variable "CURL_CFFI_VERSION" {
