@@ -33,7 +33,7 @@ variable "CURL_CFFI_VERSION" {
 
 variable "DENO_VERSION" {
   // renovate: datasource=github-releases depName=denoland/deno versioning=semver
-  default = "v2.9.8"
+  default = "v2.9.9"
 }
 
 variable "IMAGE_VERSION" {
