@@ -13,7 +13,7 @@ variable "DIGEST" {
 
 variable "PYPI_VERSION" {
   // renovate: datasource=pypi depName=huggingface_hub versioning=pep440
-  default = "2.6.0"
+  default = "2.7.0"
 }
 
 variable "IMAGE_VERSION" {
