@@ -4,11 +4,11 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=docker depName=ghcr.io/librespeed/speedtest versioning=semver
-  default = "6.3.2"
+  default = "6.3.3"
 }
 
 variable "DIGEST" {
-  default = "sha256:2cf2125f6cf95578d627914d268260668a03e264e6a4bf7dd907f607ac3252c2"
+  default = "sha256:01c83d98e8226823b016f14212bfe477aafe9d185af4d75724833f0ce6b268a7"
 }
 
 variable "IMAGE_VERSION" {
