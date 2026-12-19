@@ -4,7 +4,7 @@ set -euo pipefail
 app_dir="$(cd "$(dirname "$0")" && pwd)"
 context_dir="$app_dir/.build"
 # renovate: datasource=docker depName=docker.io/library/python versioning=docker
-builder_image="python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d"
+builder_image="python:3.15-slim@sha256:614f36057c9e5cc2d5e0f537d9e6986170e27bc010d05aefe969ab3e11da9f5f"
 
 rm -rf "$context_dir"
 
