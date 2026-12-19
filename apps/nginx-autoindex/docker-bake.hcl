@@ -4,11 +4,11 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=docker depName=docker.io/library/nginx versioning=semver
-  default = "1.31.10"
+  default = "1.31.11"
 }
 
 variable "DIGEST" {
-  default = "sha256:a786635fd3c7b9a57ea089ab1c0713e510f3b548b65fe699ce3d59e4a926b37e"
+  default = "sha256:b7045cf4e8f06ed868be035be6769cf74868104a44c0f137edb65385c9ebbae1"
 }
 
 variable "TAGS" {
