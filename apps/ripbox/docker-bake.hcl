@@ -28,7 +28,7 @@ variable "YT_DLP_EJS_VERSION" {
 
 variable "CURL_CFFI_VERSION" {
   // renovate: datasource=pypi depName=curl_cffi versioning=pep440
-  default = "0.17.1"
+  default = "0.18.0"
 }
 
 variable "DENO_VERSION" {
